@@ -263,7 +263,8 @@ static int32_t DPHY_SlaveSetup(uint32_t clock_frequency, uint8_t n_lanes)
         DPHY_STOPSTATE_CLOCK |
         (n_lanes == 1 ? (DPHY_STOPSTATE_LANE0) : (DPHY_STOPSTATE_LANE0) | (DPHY_STOPSTATE_LANE1));
 
-    while (MIPI_CSI2_DPHY_Stopstate() != stopstate_check) {
+    // DISABLE TO ALLOW EARLY INITIALIZATION
+    while (MIPI_CSI2_DPHY_Stopstate() != stopstate_check && false) {
         if (lp_count++ < 1000000) {
             sys_busy_loop_us(1);
         } else {
