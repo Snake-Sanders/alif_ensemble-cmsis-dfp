@@ -552,6 +552,7 @@ uint32_t SERVICES_system_get_eui_extension(uint32_t services_handle, bool is_eui
         return return_code;
     }
 
+    /*
     mfg_data_t *p_mfg_data = (mfg_data_t *) device_data.MfgData;
     TEST_print(services_handle,
                "******* x-loc:%d y-loc:%d fab:%d, wafer:%d\n",
@@ -564,6 +565,7 @@ uint32_t SERVICES_system_get_eui_extension(uint32_t services_handle, bool is_eui
                p_mfg_data->year,
                p_mfg_data->week,
                p_mfg_data->lot_no);
+    */
 
     // init_test_mgf_data(device_data.MfgData);
 
