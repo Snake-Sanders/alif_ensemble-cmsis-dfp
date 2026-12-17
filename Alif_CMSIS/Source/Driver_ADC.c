@@ -345,6 +345,8 @@ static int32_t ADC_Stop(ADC_RESOURCES *ADC)
         }
     }
 
+    ADC->busy = 0U;
+
     return ARM_DRIVER_OK;
 }
 
